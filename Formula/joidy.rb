@@ -6,13 +6,13 @@ class Joidy < Formula
   depends_on "docker-compose"
 
   on_macos do
-    url "https://github.com/Axel-DaMage/joidy/archive/refs/tags/v1.1.0-beta.8.tar.gz"
-    sha256 "29c03b7de190d5190e5a252bb0ac22de41cec1bd4194b9cefefb9c6ed3dff376"
+    url "https://github.com/Axel-DaMage/joidy/archive/refs/tags/v1.1.0-beta.9.tar.gz"
+    sha256 "8c1addf15cbb50b781c4871a3f72399a14ccda01028d8c3b7c858ce61a2903eb"
   end
 
   on_linux do
-    url "https://github.com/Axel-DaMage/joidy/archive/refs/tags/v1.1.0-beta.8.tar.gz"
-    sha256 "29c03b7de190d5190e5a252bb0ac22de41cec1bd4194b9cefefb9c6ed3dff376"
+    url "https://github.com/Axel-DaMage/joidy/archive/refs/tags/v1.1.0-beta.9.tar.gz"
+    sha256 "8c1addf15cbb50b781c4871a3f72399a14ccda01028d8c3b7c858ce61a2903eb"
   end
 
   def install
